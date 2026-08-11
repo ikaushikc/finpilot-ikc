@@ -1,0 +1,60 @@
+# ── Virtual environments ────────────────────────────────────────────────────
+.env
+.env.*
+.venv/
+venv/
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Claude Code session files ─────────────────────────────────────────────────
+.claude/
+.agents/
+
+# ── Bank statement PDFs (private financial data — never commit) ───────────────
+data/*.pdf
+data/*.PDF
+
+# ── SQLite database (generated, contains private data) ───────────────────────
+# Keep the database/ folder (via .gitkeep) but ignore the DB files themselves.
+database/*.db
+database/*.db-shm
+database/*.db-wal
+database/*.sqlite
+database/*.sqlite3
+
+# ── Knowledge base documents (private — uploaded by the user) ─────────────────
+# Keep the folder structure (via .gitkeep) but ignore all uploaded documents.
+knowledge/**/*.pdf
+knowledge/**/*.PDF
+knowledge/**/*.docx
+knowledge/**/*.doc
+knowledge/**/*.txt
+knowledge/**/*.png
+knowledge/**/*.jpg
+knowledge/**/*.jpeg
+
+# ── ChromaDB vector store (auto-generated, rebuilt from knowledge files) ──────
+# Entire folder is excluded — ChromaDB recreates it on first use.
+vector_db/
+
+# ── Generated financial reports ───────────────────────────────────────────────
+# Keep the reports/ folder (via .gitkeep) but ignore generated .md files.
+reports/*.md
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
